@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SecureGuard Pro | فحص الملفات وحماية كلمات المرور</title>
+<meta name="description" content="SecureGuard Pro تطبيق تعليمي بلغة Python لفحص الملفات والتشفير وحماية كلمات المرور. Educational file scanner, encryption and password vault.">
+<meta name="claude:search" content="موقع تعريفي بالعربية والإنكليزية لتطبيق SecureGuard Pro التعليمي: فحص الملفات والتشفير وخزنة كلمات المرور. A bilingual landing page for an educational security app.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f18;--p:#141e2e;--l:#24344d;--t:#edf3fc;--m:#8fa2bf;--a:#3ddcab}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.8 'IBM Plex Sans Arabic','Segoe UI',sans-serif}
+.w{max-width:1040px;margin:auto;padding:0 18px}a{color:inherit;text-decoration:none}h1,h2,h3{line-height:1.35;margin:0 0 10px}p{margin:0 0 8px;color:var(--m)}
+.btn{font:700 15px inherit;font-family:inherit;border:1px solid var(--l);background:var(--p);color:var(--t);border-radius:10px;padding:9px 18px;cursor:pointer;display:inline-block}.go{background:var(--a);border-color:var(--a);color:#06251c}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+nav{border-bottom:1px solid var(--l)}nav .w{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav b{font-size:1.2rem;color:var(--a);margin-inline-end:auto}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:60px 18px}.hero h1{font-size:2.4rem}
+.app{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:16px;box-shadow:0 20px 60px #3ddcab1f}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.nums div{background:var(--bg);border-radius:10px;text-align:center;padding:10px;font-size:.85rem;color:var(--m)}.nums b{display:block;font-size:1.6rem;color:var(--a)}
+.line{display:flex;justify-content:space-between;border-bottom:1px solid var(--l);padding:8px 2px;font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}}
+</style>
+<nav><div class="w"><b dir="ltr">🛡 SecureGuard Pro</b>
+<a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a>
+<a href="#start"><span class="ar">التشغيل</span><span class="en">Get started</span></a>
+<a href="#faq"><span class="ar">الأسئلة</span><span class="en">FAQ</span></a>
+<button class="btn" id="lang">English</button></div></nav>
+<header class="w hero">
+<div>
+<h1><span class="ar">احمِ ملفاتك وكلمات مرورك بتطبيق واحد</span><span class="en">Protect your files and passwords in one app</span></h1>
+<p><span class="ar">تطبيق سطح مكتب تعليمي مكتوب بلغة Python: فحص أولي للملفات، تشفير قوي، وخزنة كلمات مرور بصلاحيات للمستخدمين.</span><span class="en">An educational Python desktop app: basic file checks, strong encryption and a password vault with user permissions.</span></p>
+<a class="btn go" href="#start"><span class="ar">ابدأ الآن</span><span class="en">Get started</span></a>
+<a class="btn go" href="SecureGuard.py" download><span class="ar">تحميل التطبيق</span><span class="en">Download app</span></a>
+<a class="btn" href="#features"><span class="ar">اكتشف المميزات</span><span class="en">See features</span></a>
+</div>
+<div class="app" aria-hidden="true">
+<div class="nums"><div><b>12</b><span class="ar">فحص</span><span class="en">Scans</span></div><div><b>5</b><span class="ar">تشفير</span><span class="en">Encrypted</span></div><div><b>8</b><span class="ar">كلمات</span><span class="en">Passwords</span></div></div>
+<div class="line"><span dir="ltr">report.pdf</span><span style="color:var(--a)">✔</span></div>
+<div class="line"><span dir="ltr">photo.jpg</span><span style="color:var(--a)">✔</span></div>
+<div class="line"><span dir="ltr">invoice.pdf.exe</span><span style="color:#ff6b81">⚠</span></div>
+<small style="color:var(--m)"><span class="ar">صورة توضيحية ببيانات تجريبية</span><span class="en">Illustration with sample data</span></small>
+</div>
+</header>
+<style>
+section{padding:36px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.c,details{background:var(--p);border:1px solid var(--l);border-radius:14px;padding:18px}
+pre{direction:ltr;text-align:left;background:#050910;border-radius:10px;padding:14px;overflow-x:auto;color:var(--a)}details{margin-bottom:10px}summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--l);padding:22px;text-align:center;color:var(--m)}
+</style>
+<section class="w" id="features"><h2><span class="ar">المميزات</span><span class="en">Features</span></h2><div class="cards">
+<div class="c"><h3>🔍 <span class="ar">فحص الملفات</span><span class="en">File scanner</span></h3><p><span class="ar">يكشف الامتدادات المزيفة ويحسب SHA-256 ويصدّر تقرير CSV.</span><span class="en">Spots fake extensions, computes SHA-256 and exports CSV reports.</span></p></div>
+<div class="c"><h3>🔐 <span class="ar">التشفير</span><span class="en">Encryption</span></h3><p><span class="ar">تشفير النصوص والملفات بخوارزمية AES-256-GCM.</span><span class="en">Encrypt text and files with AES-256-GCM.</span></p></div>
+<div class="c"><h3>🔑 <span class="ar">خزنة كلمات المرور</span><span class="en">Password vault</span></h3><p><span class="ar">خزنة مشفرة لكل مستخدم مع مولّد كلمات ومقياس قوة.</span><span class="en">An encrypted vault per user, with a generator and strength meter.</span></p></div>
+<div class="c"><h3>👥 <span class="ar">الصلاحيات</span><span class="en">Access control</span></h3><p><span class="ar">مدير ومستخدمون، وسجل نشاط، وقفل تلقائي.</span><span class="en">Admin and user roles, activity log and auto-lock.</span></p></div>
+<div class="c"><h3>🌐 <span class="ar">لغتان</span><span class="en">Two languages</span></h3><p><span class="ar">واجهة عربية وإنكليزية بمظهر داكن.</span><span class="en">Arabic and English dark interface.</span></p></div>
+</div></section>
+<section class="w" id="start"><h2><span class="ar">التشغيل في Windows</span><span class="en">Run it on Windows</span></h2>
+<p><span class="ar">تحتاج Python وملف SecureGuard.py. نفّذ الأمرين من مجلد الملف:</span><span class="en">You need Python and the SecureGuard.py file. Run these in its folder:</span></p>
+<pre>python -m pip install cryptography
+python SecureGuard.py</pre></section>
+<section class="w" id="faq"><h2><span class="ar">أسئلة شائعة</span><span class="en">FAQ</span></h2>
+<details><summary><span class="ar">هل يغني عن مضاد الفيروسات؟</span><span class="en">Does it replace antivirus?</span></summary><p><span class="ar">لا، الفحص يعطي مؤشرات أولية فقط.</span><span class="en">No. The scanner only gives basic indicators.</span></p></details>
+<details><summary><span class="ar">ماذا لو نسيت كلمة المرور؟</span><span class="en">What if I forget my password?</span></summary><p><span class="ar">لا يمكن استرجاع البيانات المشفرة.</span><span class="en">Encrypted data cannot be recovered.</span></p></details>
+<details><summary><span class="ar">هل الصلاحيات حماية كاملة؟</span><span class="en">Are permissions full protection?</span></summary><p><span class="ar">يفرضها التطبيق نفسه، ومن يصل إلى ملفات الجهاز يستطيع تعديلها. الخزنة تبقى مشفرة.</span><span class="en">The app enforces them, and someone with access to the device files can alter them. Vaults stay encrypted.</span></p></details>
+</section>
+<footer><span class="ar">SecureGuard Pro · مشروع طلابي تعليمي في الأمن السيبراني</span><span class="en">SecureGuard Pro · A student cybersecurity project</span></footer>
+<script>
+const b=document.getElementById('lang'),h=document.documentElement;
+function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';b.textContent=l==='ar'?'English':'العربية';try{localStorage.setItem('l',l)}catch(e){}}
+b.onclick=()=>set(h.lang==='ar'?'en':'ar');
+try{set(localStorage.getItem('l')||'ar')}catch(e){}
+</script>
+</body></html>
